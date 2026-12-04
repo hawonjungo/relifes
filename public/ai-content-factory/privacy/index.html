@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy – AI Content Factory</title>
+<style>
+  body { font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; max-width: 760px; margin: 40px auto; padding: 0 20px; color: #1f2328; }
+  h1 { font-size: 28px; } h2 { font-size: 20px; margin-top: 32px; }
+  .muted { color: #59636e; }
+</style>
+</head>
+<body>
+<h1>Privacy Policy – AI Content Factory</h1>
+<p class="muted">Last updated: December 4, 2026</p>
+
+<p>AI Content Factory ("the app") is a private, self-hosted tool operated by the owner of relifes.net. It produces short videos
+and publishes them to social media accounts that belong to the operator. The app is not offered to the public: the only
+person who signs in and connects accounts is the operator.</p>
+
+<h2>Information the app accesses</h2>
+<ul>
+  <li><strong>YouTube (Google) account.</strong> When the operator connects a YouTube channel, the app requests these scopes:
+    <ul>
+      <li><code>https://www.googleapis.com/auth/youtube.upload</code>: to upload videos that the app generated to the
+        operator's own channel, and to set their title, description and privacy status.</li>
+      <li><code>https://www.googleapis.com/auth/youtube.readonly</code> and
+        <code>https://www.googleapis.com/auth/yt-analytics.readonly</code>: to read aggregate statistics (view, like and
+        comment counts, and audience retention) of the videos the app itself uploaded, shown only to the operator on a
+        private dashboard.</li>
+    </ul>
+    The app does not read, collect or store data about individual viewers, comment text, subscribers, or any other
+    YouTube data.</li>
+  <li><strong>TikTok account</strong> (optional). If connected, the app uses TikTok's Content Posting API only to post the
+    operator's own videos.</li>
+  <li><strong>OAuth tokens.</strong> The access and refresh tokens returned by these services are stored on the operator's
+    server, encrypted at rest (AES-GCM), and are used only for the uploads and statistics described above.</li>
+</ul>
+
+<h2>How information is used and shared</h2>
+<p>Tokens and account identifiers are used only to publish the operator's videos and read their aggregate statistics. They are never sold, shared with third
+parties, used for advertising, or used to train AI models. Video content is generated from stock footage (Pexels),
+text-to-speech and AI text services; no personal data of other people is sent to those services.</p>
+
+<h2>Google API Services</h2>
+<p>The app's use and transfer of information received from Google APIs adheres to the
+<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+including the Limited Use requirements. The app uses YouTube API Services; by using it you are also bound by the
+<a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the
+<a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+<h2>Retention and deletion</h2>
+<p>Tokens are kept only while an account is connected. Disconnecting an account in the app deletes its stored tokens
+immediately. You can also revoke the app's access at any time from your Google account at
+<a href="https://myaccount.google.com/permissions">https://myaccount.google.com/permissions</a> (or the equivalent page of
+TikTok). Generated videos remain on the platforms where they were published until you delete them there.</p>
+
+<h2>Security</h2>
+<p>The app runs on a private server. Its dashboard is reachable only over a private network and requires a password; only
+the OAuth return address is reachable from the internet. Tokens are encrypted at rest.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy: <a href="mailto:hawon.jungo@gmail.com">hawon.jungo@gmail.com</a>.</p>
+</body>
+</html>
