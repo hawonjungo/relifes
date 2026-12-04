@@ -32,9 +32,14 @@ also subject to the <a href="https://policies.google.com/privacy">Google Privacy
       <li><code>https://www.googleapis.com/auth/youtube.readonly</code>: to read the view, like and comment counts of the
         videos the app itself uploaded (including ones that are still private or scheduled), shown only to the operator
         on a private statistics page.</li>
+      <li><code>https://www.googleapis.com/auth/yt-analytics.readonly</code>: to read aggregate YouTube Analytics reports
+        (audience retention curve, average view duration and average percentage viewed) of the videos the app itself
+        uploaded. The app uses these aggregate numbers to show the operator where viewers stop watching and to derive
+        short writing guidelines for the next scripts (for example "open with the strongest visual"). No data about
+        individual viewers is requested or available.</li>
     </ul>
     The app stores the channel id and name, the ids and URLs of the videos it uploaded, and periodic snapshots of those
-    videos' view, like and comment counts. It does not read, collect or store data about individual viewers, comment
+    videos' view, like and comment counts, and the latest aggregate retention report of each of those videos. It does not read, collect or store data about individual viewers, comment
     text, subscribers, or any other YouTube data.</li>
   <li><strong>Instagram and Facebook (Meta)</strong> (optional). If connected, the app uses the Instagram Graph API and the
     Facebook Pages API only to publish the operator's own videos as Reels to the operator's own Instagram professional
@@ -62,10 +67,11 @@ including the Limited Use requirements.</p>
 
 <h2>Retention and deletion</h2>
 <ul>
-  <li>Statistics snapshots obtained from YouTube are kept for at most 30 days and are then deleted automatically; the
-    current numbers are refreshed from YouTube every 6 hours while the account is connected.</li>
+  <li>Statistics snapshots and retention reports obtained from YouTube are kept for at most 30 days and are then deleted
+    automatically; statistics are refreshed every 6 hours and retention reports daily while the account is connected.
+    Only the latest retention report per video is kept.</li>
   <li>OAuth tokens are kept only while an account is connected. Disconnecting YouTube in the app revokes the app's access
-    with Google, deletes the stored tokens immediately and deletes the stored YouTube statistics.</li>
+    with Google, deletes the stored tokens immediately and deletes the stored YouTube statistics and retention reports.</li>
   <li>You can also revoke the app's access at any time from the Google security settings page at
     <a href="https://security.google.com/settings/security/permissions">https://security.google.com/settings/security/permissions</a>
     (or the equivalent page of Meta or TikTok). After access is revoked, the app can no longer refresh YouTube data and
