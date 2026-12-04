@@ -18,48 +18,71 @@
 and publishes them to social media accounts that belong to the operator. The app is not offered to the public: the only
 person who signs in and connects accounts is the operator.</p>
 
-<h2>Information the app accesses</h2>
+<h2>YouTube API Services</h2>
+<p>The app uses YouTube API Services. By using the app you agree to be bound by the
+<a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Information obtained through YouTube API Services is
+also subject to the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+<h2>Information the app accesses, collects and stores</h2>
 <ul>
   <li><strong>YouTube (Google) account.</strong> When the operator connects a YouTube channel, the app requests these scopes:
     <ul>
       <li><code>https://www.googleapis.com/auth/youtube.upload</code>: to upload videos that the app generated to the
-        operator's own channel, and to set their title, description and privacy status.</li>
-      <li><code>https://www.googleapis.com/auth/youtube.readonly</code> and
-        <code>https://www.googleapis.com/auth/yt-analytics.readonly</code>: to read aggregate statistics (view, like and
-        comment counts, and audience retention) of the videos the app itself uploaded, shown only to the operator on a
-        private dashboard.</li>
+        operator's own channel, and to set their title, description, privacy status and publish time.</li>
+      <li><code>https://www.googleapis.com/auth/youtube.readonly</code>: to read the view, like and comment counts of the
+        videos the app itself uploaded (including ones that are still private or scheduled), shown only to the operator
+        on a private statistics page.</li>
     </ul>
-    The app does not read, collect or store data about individual viewers, comment text, subscribers, or any other
-    YouTube data.</li>
-  <li><strong>TikTok account</strong> (optional). If connected, the app uses TikTok's Content Posting API only to post the
-    operator's own videos.</li>
+    The app stores the channel id and name, the ids and URLs of the videos it uploaded, and periodic snapshots of those
+    videos' view, like and comment counts. It does not read, collect or store data about individual viewers, comment
+    text, subscribers, or any other YouTube data.</li>
+  <li><strong>Instagram and Facebook (Meta)</strong> (optional). If connected, the app uses the Instagram Graph API and the
+    Facebook Pages API only to publish the operator's own videos as Reels to the operator's own Instagram professional
+    account and Facebook Page, and stores the Page / account id and name.</li>
+  <li><strong>TikTok account</strong> (optional). If connected, the app uses TikTok's Content Posting API only to send the
+    operator's own videos to the operator's own TikTok account.</li>
   <li><strong>OAuth tokens.</strong> The access and refresh tokens returned by these services are stored on the operator's
     server, encrypted at rest (AES-GCM), and are used only for the uploads and statistics described above.</li>
 </ul>
 
 <h2>How information is used and shared</h2>
-<p>Tokens and account identifiers are used only to publish the operator's videos and read their aggregate statistics. They are never sold, shared with third
-parties, used for advertising, or used to train AI models. Video content is generated from stock footage (Pexels),
-text-to-speech and AI text services; no personal data of other people is sent to those services.</p>
+<p>The information above is used only to publish the operator's videos and to show the operator how those videos perform.
+It is never sold, shared with third parties, used for advertising, or used to train AI models. Video content is
+generated from stock footage (Pexels), text-to-speech and AI text services; no data obtained from YouTube, Google, Meta
+or TikTok is sent to those services.</p>
 
-<h2>Google API Services</h2>
+<h2>Cookies and similar technologies</h2>
+<p>The app's dashboard uses a single first-party session cookie to keep the operator signed in. The app does not place,
+access or recognize cookies or similar technologies on the devices of YouTube viewers or any other end users.</p>
+
+<h2>Google API Services User Data Policy</h2>
 <p>The app's use and transfer of information received from Google APIs adheres to the
 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
-including the Limited Use requirements. The app uses YouTube API Services; by using it you are also bound by the
-<a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the
-<a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+including the Limited Use requirements.</p>
 
 <h2>Retention and deletion</h2>
-<p>Tokens are kept only while an account is connected. Disconnecting an account in the app deletes its stored tokens
-immediately. You can also revoke the app's access at any time from your Google account at
-<a href="https://myaccount.google.com/permissions">https://myaccount.google.com/permissions</a> (or the equivalent page of
-TikTok). Generated videos remain on the platforms where they were published until you delete them there.</p>
+<ul>
+  <li>Statistics snapshots obtained from YouTube are kept for at most 30 days and are then deleted automatically; the
+    current numbers are refreshed from YouTube every 6 hours while the account is connected.</li>
+  <li>OAuth tokens are kept only while an account is connected. Disconnecting YouTube in the app revokes the app's access
+    with Google, deletes the stored tokens immediately and deletes the stored YouTube statistics.</li>
+  <li>You can also revoke the app's access at any time from the Google security settings page at
+    <a href="https://security.google.com/settings/security/permissions">https://security.google.com/settings/security/permissions</a>
+    (or the equivalent page of Meta or TikTok). After access is revoked, the app can no longer refresh YouTube data and
+    the remaining statistics are deleted within 30 days.</li>
+  <li>To request deletion of any stored data, email the contact address below; it is deleted within 7 days.</li>
+  <li>Videos that were published remain on the platforms until you delete them there.</li>
+</ul>
 
 <h2>Security</h2>
-<p>The app runs on a private server. Its dashboard is reachable only over a private network and requires a password; only
-the OAuth return address is reachable from the internet. Tokens are encrypted at rest.</p>
+<p>The app runs on a private server. Its dashboard is reachable only from the operator's own devices over a private network
+(Tailscale); only the OAuth return address and short-lived signed video links used by Meta to fetch a video are reachable
+from the internet. Tokens are encrypted at rest.</p>
+
+<h2>Changes</h2>
+<p>Changes to this policy are published on this page with a new "Last updated" date.</p>
 
 <h2>Contact</h2>
-<p>Questions about this policy: <a href="mailto:hawon.jungo@gmail.com">hawon.jungo@gmail.com</a>.</p>
+<p>Questions or deletion requests: <a href="mailto:hawon.jungo@gmail.com">hawon.jungo@gmail.com</a>.</p>
 </body>
 </html>
